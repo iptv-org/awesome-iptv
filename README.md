@@ -8,7 +8,6 @@ A curated list of resources related to IPTV.
 - 📡 [Providers](https://github.com/iptv-org/awesome-iptv/discussions/categories/providers)
   - [TV](https://github.com/iptv-org/awesome-iptv/discussions/categories/providers?discussions_q=is%3Aopen+category%3AProviders+label%3ATV)
   - [EPG](https://github.com/iptv-org/awesome-iptv/discussions/categories/providers?discussions_q=is%3Aopen+category%3AProviders+label%3AEPG)
-  - [VOD](https://github.com/iptv-org/awesome-iptv/discussions/categories/providers?discussions_q=is%3Aopen+category%3AProviders+label%3AVOD)
 - 📺 [Players](https://github.com/iptv-org/awesome-iptv/discussions/categories/players)
   - [Web](https://github.com/iptv-org/awesome-iptv/discussions/categories/players?discussions_q=is%3Aopen+category%3APlayers+label%3AWeb)
   - [Windows](https://github.com/iptv-org/awesome-iptv/discussions/categories/players?discussions_q=is%3Aopen+category%3APlayers+label%3AWindows)
