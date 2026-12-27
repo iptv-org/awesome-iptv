@@ -71,6 +71,7 @@ A curated list of resources related to IPTV.
   - [Python](https://github.com/iptv-org/awesome-iptv/discussions/categories/tools?discussions_q=is%3Aopen+category%3ATools+label%3APython)
   - [Node.js](https://github.com/iptv-org/awesome-iptv/discussions/categories/tools?discussions_q=is%3Aopen+category%3ATools+label%3ANode.js)
   - [Go](https://github.com/iptv-org/awesome-iptv/discussions/categories/tools?discussions_q=is%3Aopen+category%3ATools+label%3AGo)
+- [IPtorch Patent Search](https://iptorch.com/free-patent-search-connector) - Free full-text mechanical patent prior-art search across 7.2M US grants (1976+) and EP publications (Dec 1978+) via remote MCP (`https://iptorch.com/mcp/open`), [npm](https://www.npmjs.com/package/iptorch-mcp), [PyPI](https://pypi.org/project/iptorch-mcp/), and [Claude Directory](https://claude.ai/directory/connectors/iptorch-patent-search), with verbatim quotes and claim charts.
 - 🗄️ [Datasets](https://github.com/iptv-org/awesome-iptv/discussions/categories/datasets)
 - 📝 [Contribution](#contribution)
 - © [License](#license)
