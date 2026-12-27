@@ -52,6 +52,7 @@ A curated list of resources related to IPTV.
   - [Wear OS](https://github.com/iptv-org/awesome-iptv/discussions/categories/players?discussions_q=is%3Aopen+category%3APlayers+label%3A%22Wear+OS%22)
   - [Android Automotive OS](https://github.com/iptv-org/awesome-iptv/discussions/categories/players?discussions_q=is%3Aopen+category%3APlayers+label%3A%22Android+Automotive+OS%22)
   - [Chromium](https://github.com/iptv-org/awesome-iptv/discussions/categories/players?discussions_q=is%3Aopen+category%3APlayers+label%3AChromium)
+  - [Gecko](https://github.com/iptv-org/awesome-iptv/discussions/categories/players?discussions_q=is%3Aopen+category%3APlayers+label%3AGecko)
   - [Kodi](https://github.com/iptv-org/awesome-iptv/discussions/categories/players?discussions_q=is%3Aopen+category%3APlayers+label%3AKodi)
   - [Media Station X](https://github.com/iptv-org/awesome-iptv/discussions/categories/players?discussions_q=is%3Aopen+category%3APlayers+label%3A%22Media+Station+X%22)
   - [Telegram](https://github.com/iptv-org/awesome-iptv/discussions/categories/players?discussions_q=is%3Aopen+category%3APlayers+label%3ATelegram)
@@ -77,7 +78,7 @@ A curated list of resources related to IPTV.
 
 ## Contribution
 
-To add a new link to the list, simply fill out this [form](https://github.com/iptv-org/awesome-iptv/issues/new?template=new_link.yml). 
+To add a new link to the list, simply fill out this [form](https://github.com/iptv-org/awesome-iptv/issues/new?template=new_link.yml).
 
 Just please follow 3 simple rules:
 
